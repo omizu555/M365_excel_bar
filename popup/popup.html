@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Excel Scrollbar+</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📊 Excel Scrollbar+</h1>
+    </header>
+
+    <div class="setting-group toggle-group">
+      <label class="toggle-label">
+        <span>有効</span>
+        <input type="checkbox" id="enabled" checked>
+        <span class="toggle-switch"></span>
+      </label>
+    </div>
+
+    <div class="setting-group">
+      <label class="setting-label">スクロールバーの太さ</label>
+      <div class="slider-row">
+        <input type="range" id="widthSlider" min="8" max="40" value="16" step="1">
+        <div class="value-input">
+          <input type="number" id="widthNumber" min="8" max="40" value="16" step="1">
+          <span class="unit">px</span>
+        </div>
+      </div>
+      <div class="range-labels">
+        <span>8</span>
+        <span>40</span>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <label class="setting-label">つまみの色</label>
+      <div class="color-row">
+        <input type="color" id="thumbColor" value="#888888">
+        <input type="text" id="thumbColorText" value="#888888" maxlength="7" class="color-text">
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <label class="setting-label">背景の色</label>
+      <div class="color-row">
+        <input type="color" id="trackColor" value="#f1f1f1">
+        <input type="text" id="trackColorText" value="#f1f1f1" maxlength="7" class="color-text">
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <label class="setting-label">プレビュー</label>
+      <div class="preview-box" id="previewBox">
+        <div class="preview-content"></div>
+      </div>
+    </div>
+
+    <button id="resetBtn" class="reset-btn">デフォルトに戻す</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
